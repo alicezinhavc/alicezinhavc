@@ -1,0 +1,59 @@
+
+name: GitHub Activity and Achievements
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Activity Graph
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/activity.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: alicezinhavc
+          base: ""
+          config_timezone: America/Sao_Paulo
+          plugin_habits: yes
+          plugin_habits_facts: no
+          plugin_habits_charts: yes
+          plugin_habits_charts_type: graph
+          plugin_habits_days: 30
+          extras_css: |
+            :root {
+              --color-text: #E9D5FF;
+              --color-background: #0D1117;
+              --color-border: #39254C;
+            }
+            h2, h3 {
+              color: #C084FC !important;
+            }
+
+      - name: Generate Achievements
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/achievements.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: alicezinhavc
+          base: ""
+          config_timezone: America/Sao_Paulo
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: C
+          extras_css: |
+            :root {
+              --color-text: #E9D5FF;
+              --color-background: #0D1117;
+              --color-border: #39254C;
+            }
+            h2, h3 {
+              color: #C084FC !important;
+            }
