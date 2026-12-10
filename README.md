@@ -1,5 +1,7 @@
 
-<!-- BANNER -->
+<!-- ====================================== -->
+<!--                 BANNER                 -->
+<!-- ====================================== -->
 
 <div align="center">
 
@@ -17,7 +19,9 @@
 
 <br/>
 
-<!-- SOBRE MIM -->
+<!-- ====================================== -->
+<!--                SOBRE MIM               -->
+<!-- ====================================== -->
 
 ---
 
@@ -56,7 +60,9 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <br/>
 
-<!-- TECNOLOGIAS -->
+<!-- ====================================== -->
+<!--              TECNOLOGIAS               -->
+<!-- ====================================== -->
 
 ---
 
@@ -125,7 +131,9 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <br/>
 
-<!-- STACK -->
+<!-- ====================================== -->
+<!--                MEU STACK               -->
+<!-- ====================================== -->
 
 ---
 
@@ -135,15 +143,22 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
-#### 💻 Web Development
+<h4>💻 Web Development</h4>
 
 <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS-8545AC?style=flat-square&labelColor=161B22"/>
 
+<br/>
+
 <img src="https://img.shields.io/badge/Backend-PHP%20%7C%20Node.js-8545AC?style=flat-square&labelColor=161B22"/>
 
+<br/>
+
 <img src="https://img.shields.io/badge/Frameworks-React%20%7C%20Symfony-8545AC?style=flat-square&labelColor=161B22"/>
+
+<br/>
 
 <img src="https://img.shields.io/badge/Status-Learning-C084FC?style=flat-square&labelColor=161B22"/>
 
@@ -151,17 +166,24 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <td width="50%" valign="top">
 
-#### 🎮 Game Development
+<h4>🎮 Game Development</h4>
 
-<img src="https://img.shields.io/badge/Language-C++-8545AC?style=flat-square&labelColor=161B22"/>
+<img src="https://img.shields.io/badge/Language-C%2B%2B-8545AC?style=flat-square&labelColor=161B22"/>
+
+<br/>
 
 <img src="https://img.shields.io/badge/Language-Java-8545AC?style=flat-square&labelColor=161B22"/>
 
+<br/>
+
 <img src="https://img.shields.io/badge/Language-Lua-8545AC?style=flat-square&labelColor=161B22"/>
+
+<br/>
 
 <img src="https://img.shields.io/badge/Education-Game%20Programming-C084FC?style=flat-square&labelColor=161B22"/>
 
 </td>
+
 </tr>
 </table>
 
@@ -181,7 +203,9 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <br/>
 
-<!-- PROJETOS -->
+<!-- ====================================== -->
+<!--                PROJETOS                -->
+<!-- ====================================== -->
 
 ---
 
@@ -280,7 +304,9 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <br/>
 
-<!-- ESTATÍSTICAS -->
+<!-- ====================================== -->
+<!--            GITHUB ANALYTICS            -->
+<!-- ====================================== -->
 
 ---
 
@@ -290,26 +316,40 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <br/>
 
-
+<!-- GITHUB STATS - GERADO PELO GITHUB ACTIONS -->
 
 <img width="49%" src="./assets/stats.svg" alt="GitHub Stats"/>
 
+<!-- TOP LANGUAGES - GERADO PELO GITHUB ACTIONS -->
+
 <img width="41%" src="./assets/top-langs.svg" alt="Top Languages"/>
 
-
 <br/><br/>
+
+<!-- GITHUB STREAK -->
 
 <img width="90%" src="https://streak-stats.demolab.com?user=alicezinhavc&background=0D1117&border=39254C&stroke=39254C&ring=A855F7&fire=C084FC&currStreakNum=E9D5FF&sideNums=E9D5FF&currStreakLabel=C084FC&sideLabels=C084FC&dates=8B949E" alt="GitHub Streak"/>
 
 <br/><br/>
 
+<!-- ACTIVITY GRAPH
+Temporariamente desativado até corrigirmos o serviço.
+
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alicezinhavc&bg_color=0D1117&color=C084FC&line=A855F7&point=E9D5FF&area=true&area_color=4C1D95&hide_border=true&custom_title=Activity%20Timeline" alt="Activity Graph"/>
+
+-->
 
 </div>
 
 <br/>
 
-<!-- CONQUISTAS -->
+<!-- ====================================== -->
+<!--              CONQUISTAS                -->
+<!-- ====================================== -->
+
+<!--
+Seção temporariamente desativada até corrigirmos
+o serviço responsável pelos troféus.
 
 ---
 
@@ -325,10 +365,11 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <br/>
 
-<!-- CONTRIBUTION GARDEN -->
+-->
 
----
-
+<!-- ====================================== -->
+<!--          CONTRIBUTION GARDEN           -->
+<!-- ====================================== -->
 
 ---
 
@@ -348,10 +389,9 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <br/>
 
-
-<br/>
-
-<!-- CONTATO -->
+<!-- ====================================== -->
+<!--                CONTATO                 -->
+<!-- ====================================== -->
 
 ---
 
@@ -364,22 +404,28 @@ I am currently studying Web Development, exploring technologies that allow me to
 <a href="https://www.instagram.com/alicezinhavc/">
   <img src="https://img.shields.io/badge/INSTAGRAM-161B22?style=flat-square&logo=instagram&logoColor=C084FC"/>
 </a>
+
 &nbsp;
+
 <a href="https://discord.com/users/1327397686155939840">
   <img src="https://img.shields.io/badge/DISCORD-161B22?style=flat-square&logo=discord&logoColor=C084FC"/>
 </a>
+
 &nbsp;
+
 <a href="https://github.com/alicezinhavc">
   <img src="https://img.shields.io/badge/GITHUB-161B22?style=flat-square&logo=github&logoColor=C084FC"/>
 </a>
 
 <!--
-Ative depois de publicar o portfólio.
+Ativar depois de publicar o portfólio.
 
 &nbsp;
+
 <a href="https://alicezinhavc.github.io/">
   <img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=flat-square&logo=googlechrome&logoColor=C084FC"/>
 </a>
+
 -->
 
 <br/><br/>
@@ -391,6 +437,10 @@ Ative depois de publicar o portfólio.
 <sub>Between code, creativity, and new possibilities.</sub>
 
 <br/><br/>
+
+<!-- ====================================== -->
+<!--                 FOOTER                 -->
+<!-- ====================================== -->
 
 <code>Made with ♡ by Alice Vicente</code>
 
