@@ -338,49 +338,6 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <br/>
 
-<!-- ====================================== -->
-<!--             ACTIVITY GRAPH             -->
-<!-- ====================================== -->
-
----
-
-<div align="center">
-
-### ◈ Activity Timeline
-
-<sub>Um olhar sobre minha atividade no GitHub.</sub>
-
-<sub>A look at my GitHub activity.</sub>
-
-<br/><br/>
-
-<img width="90%" src="./assets/activity.svg" alt="GitHub Activity Graph"/>
-
-</div>
-
-<br/>
-
-<!-- ====================================== -->
-<!--              CONQUISTAS                -->
-<!-- ====================================== -->
-
----
-
-<div align="center">
-
-### ♕ Conquistas | Achievements
-
-<sub>Pequenas conquistas, grandes aprendizados.</sub>
-
-<sub>Small achievements, great lessons.</sub>
-
-<br/><br/>
-
-<img width="90%" src="./assets/achievements.svg" alt="GitHub Achievements"/>
-
-</div>
-
-<br/>
 
 <!-- ====================================== -->
 <!--          CONTRIBUTION GARDEN           -->
