@@ -10,52 +10,28 @@ permissions:
   contents: write
 
 jobs:
-  metrics:
+  generate:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Activity Graph
-        uses: lowlighter/metrics@latest
-        with:
-          filename: assets/activity.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: alicezinhavc
-          base: ""
-          config_timezone: America/Sao_Paulo
-          plugin_habits: yes
-          plugin_habits_facts: no
-          plugin_habits_charts: yes
-          plugin_habits_charts_type: graph
-          plugin_habits_days: 30
-          extras_css: |
-            :root {
-              --color-text: #E9D5FF;
-              --color-background: #0D1117;
-              --color-border: #39254C;
-            }
-            h2, h3 {
-              color: #C084FC !important;
-            }
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Generate Achievements
-        uses: lowlighter/metrics@latest
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
-          filename: assets/achievements.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: alicezinhavc
-          base: ""
-          debug: yes
-          debug_flags: verbose
-          config_timezone: America/Sao_Paulo
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: C
-          extras_css: |
-            :root {
-              --color-text: #E9D5FF;
-              --color-background: #0D1117;
-              --color-border: #39254C;
-            }
-            h2, h3 {
-              color: #C084FC !important;
-            }
+          python-version: "3.12"
+
+      - name: Generate custom SVGs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: alicezinhavc
+        run: python .github/scripts/generate_metrics.py
+
+      - name: Save SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity.svg assets/achievements.svg
+          git diff --cached --quiet || git commit -m "Update activity and achievements"
+          git push
