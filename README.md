@@ -314,13 +314,17 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 ### ♡ GitHub Analytics
 
-<br/>
+<sub>Cada contribuição faz parte da minha evolução.</sub>
 
-<!-- GITHUB STATS - GERADO PELO GITHUB ACTIONS -->
+<sub>Every contribution is part of my evolution.</sub>
+
+<br/><br/>
+
+<!-- GITHUB STATS -->
 
 <img width="49%" src="./assets/stats.svg" alt="GitHub Stats"/>
 
-<!-- TOP LANGUAGES - GERADO PELO GITHUB ACTIONS -->
+<!-- TOP LANGUAGES -->
 
 <img width="41%" src="./assets/top-langs.svg" alt="Top Languages"/>
 
@@ -330,14 +334,27 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <img width="90%" src="https://streak-stats.demolab.com?user=alicezinhavc&background=0D1117&border=39254C&stroke=39254C&ring=A855F7&fire=C084FC&currStreakNum=E9D5FF&sideNums=E9D5FF&currStreakLabel=C084FC&sideLabels=C084FC&dates=8B949E" alt="GitHub Streak"/>
 
+</div>
+
+<br/>
+
+<!-- ====================================== -->
+<!--             ACTIVITY GRAPH             -->
+<!-- ====================================== -->
+
+---
+
+<div align="center">
+
+### ◈ Activity Timeline
+
+<sub>Um olhar sobre minha atividade no GitHub.</sub>
+
+<sub>A look at my GitHub activity.</sub>
+
 <br/><br/>
 
-<!-- ACTIVITY GRAPH
-Temporariamente desativado até corrigirmos o serviço.
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alicezinhavc&bg_color=0D1117&color=C084FC&line=A855F7&point=E9D5FF&area=true&area_color=4C1D95&hide_border=true&custom_title=Activity%20Timeline" alt="Activity Graph"/>
-
--->
+<img width="90%" src="./assets/activity.svg" alt="GitHub Activity Graph"/>
 
 </div>
 
@@ -347,25 +364,23 @@ Temporariamente desativado até corrigirmos o serviço.
 <!--              CONQUISTAS                -->
 <!-- ====================================== -->
 
-<!--
-Seção temporariamente desativada até corrigirmos
-o serviço responsável pelos troféus.
-
 ---
 
 <div align="center">
 
 ### ♕ Conquistas | Achievements
 
-<br/>
+<sub>Pequenas conquistas, grandes aprendizados.</sub>
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=alicezinhavc&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" alt="GitHub Trophies"/>
+<sub>Small achievements, great lessons.</sub>
+
+<br/><br/>
+
+<img width="90%" src="./assets/achievements.svg" alt="GitHub Achievements"/>
 
 </div>
 
 <br/>
-
--->
 
 <!-- ====================================== -->
 <!--          CONTRIBUTION GARDEN           -->
