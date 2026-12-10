@@ -291,9 +291,10 @@ I am currently studying Web Development, exploring technologies that allow me to
 <br/>
 
 
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=alicezinhavc&show_icons=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=C9D1D9&border_color=39254C&border_radius=6" alt="GitHub Stats"/>
 
-<img width="41%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=alicezinhavc&layout=compact&bg_color=0D1117&title_color=C084FC&text_color=C9D1D9&border_color=39254C&border_radius=6" alt="Top Languages"/>
+<img width="49%" src="./assets/stats.svg" alt="GitHub Stats"/>
+
+<img width="41%" src="./assets/top-langs.svg" alt="Top Languages"/>
 
 
 <br/><br/>
