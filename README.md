@@ -326,6 +326,9 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 ---
 
+
+---
+
 <div align="center">
 
 ### ♡ Contribution Garden
@@ -336,18 +339,12 @@ I am currently studying Web Development, exploring technologies that allow me to
 
 <br/><br/>
 
-<!--
-Ative este bloco depois de executar o GitHub Action da Snake.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alicezinhavc/alicezinhavc/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alicezinhavc/alicezinhavc/output/github-contribution-grid-snake.svg"/>
-  <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/alicezinhavc/alicezinhavc/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
-
--->
+<img width="100%" src="https://raw.githubusercontent.com/alicezinhavc/alicezinhavc/output/snake.svg" alt="Contribution Garden"/>
 
 </div>
+
+<br/>
+
 
 <br/>
 
