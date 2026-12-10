@@ -44,6 +44,8 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: alicezinhavc
           base: ""
+          debug: yes
+          debug_flags: verbose
           config_timezone: America/Sao_Paulo
           plugin_achievements: yes
           plugin_achievements_display: compact
